@@ -1,0 +1,137 @@
+{
+  "东方财富-概念板块列表": {
+    "status": "non_json",
+    "status_code": 502,
+    "size_bytes": 157,
+    "sample": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.26.2</center>\r\n</body>\r\n</html>\r\n"
+  },
+  "东方财富-概念板块成分股(人工智能BK0800)": {
+    "status": "non_json",
+    "status_code": 502,
+    "size_bytes": 157,
+    "sample": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.26.2</center>\r\n</body>\r\n</html>\r\n"
+  },
+  "东方财富-行业板块列表": {
+    "status": "non_json",
+    "status_code": 502,
+    "size_bytes": 157,
+    "sample": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.26.2</center>\r\n</body>\r\n</html>\r\n"
+  },
+  "东方财富-行业板块成分股(半导体BK1036)": {
+    "status": "non_json",
+    "status_code": 502,
+    "size_bytes": 157,
+    "sample": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.26.2</center>\r\n</body>\r\n</html>\r\n"
+  },
+  "东方财富-板块详情(BK0800)": {
+    "status": "non_json",
+    "status_code": 502,
+    "size_bytes": 157,
+    "sample": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.26.2</center>\r\n</body>\r\n</html>\r\n"
+  },
+  "东方财富-产业链(行业细分)": {
+    "status": "non_json",
+    "status_code": 502,
+    "size_bytes": 157,
+    "sample": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.26.2</center>\r\n</body>\r\n</html>\r\n"
+  },
+  "东方财富-概念板块涨跌排行": {
+    "status": "non_json",
+    "status_code": 502,
+    "size_bytes": 157,
+    "sample": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.26.2</center>\r\n</body>\r\n</html>\r\n"
+  },
+  "申万宏源-一级行业分类": {
+    "status": "error",
+    "error": "HTTPSConnectionPool(host='www.swsindex.com', port=443): Read timed out. (read timeout=15)"
+  },
+  "申万宏源-行业指数成分股": {
+    "status": "error",
+    "error": "HTTPSConnectionPool(host='www.swsindex.com', port=443): Read timed out. (read timeout=15)"
+  },
+  "同花顺-产业链概念": {
+    "status": "non_json",
+    "status_code": 200,
+    "size_bytes": 104080,
+    "sample": "<!DOCTYPE html>\r\n<html>\r\n<head>\r\n    <meta http-equiv=\"X-UA-Compatible\" content=\"edge\" charset=\"gbk\"> </meta>\r\n    <title>概念板块_同花顺行情中心_同花顺财经网</title>\r\n    <meta name=\"keywords\" content=\"金融,金融网,金融服务,金融网站,金融信息,金融资讯,金融信息服务,投资,金融投资,投资理财,股票\"/>\r\n    <meta name=\"description\" content=\"核新同花顺网络信息股份有限公司（同花顺）成立于1995年，是一家专业的互联网金融数据服务商，为您全方位提供财经资讯及全球金融市场行情，覆盖股票、基金、期货、外汇、债券、银行、黄金等多种面向个人和企业的服务。\"/>\r\n    <link rel=\"stylesheet\" href=\"http://s.thsi.cn/js/webHQ/resources/m.min.css\">\r\n     <script type=\"text/javascri"
+  },
+  "同花顺-行业分类API": {
+    "status": "non_json",
+    "status_code": 200,
+    "size_bytes": 63983,
+    "sample": "<!DOCTYPE html>\r\n<html>\r\n<head>\r\n    <meta http-equiv=\"X-UA-Compatible\" content=\"edge\" charset=\"gbk\"> </meta>\r\n    <title>同花顺行业_同花顺行情中心_同花顺财经网</title>\r\n    <meta name=\"keywords\" content=\"金融,金融网,金融服务,金融网站,金融信息,金融资讯,金融信息服务,投资,金融投资,投资理财,股票\"/>\r\n    <meta name=\"description\" content=\"核新同花顺网络信息股份有限公司（同花顺）成立于1995年，是一家专业的互联网金融数据服务商，为您全方位提供财经资讯及全球金融市场行情，覆盖股票、基金、期货、外汇、债券、银行、黄金等多种面向个人和企业的服务。\"/>\r\n    <link rel=\"stylesheet\" href=\"http://s.thsi.cn/js/webHQ/resources/m.min.css\">\r\n     <script type=\"text/javascr"
+  },
+  "同花顺-概念板块": {
+    "status": "non_json",
+    "status_code": 200,
+    "size_bytes": 75912,
+    "sample": "<!DOCTYPE html>\r\n<html>\r\n<head>\r\n    <meta charset=\"gbk\">\r\n    <title>概念详情_同花顺行情中心_同花顺财经网</title>\r\n    <meta name=\"keywords\" content=\"金融,金融网,金融服务,金融网站,金融信息,金融资讯,金融信息服务,投资,金融投资,投资理财,股票\"/>\r\n    <meta name=\"description\" content=\"核新同花顺网络信息股份有限公司（同花顺）成立于1995年，是一家专业的互联网金融数据服务商，为您全方位提供财经资讯及全球金融市场行情，覆盖股票、基金、期货、外汇、债券、银行、黄金等多种面向个人和企业的服务。\"/>\r\n    <link rel=\"stylesheet\" href=\"http://s.thsi.cn/js/webHQ/resources/m.min.css\">\r\n     <script type=\"text/javascript\" src=\"//s.thsi.cn/js/chameleon/chameleon.1.7.min."
+  },
+  "东方财富-板块资金流向": {
+    "status": "non_json",
+    "status_code": 502,
+    "size_bytes": 157,
+    "sample": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.26.2</center>\r\n</body>\r\n</html>\r\n"
+  },
+  "akshare-概念板块": {
+    "status": "error",
+    "error": "HTTPSConnectionPool(host='79.push2.eastmoney.com', port=443): Max retries exceeded with url: /api/qt/clist/get?pn=1&pz=100&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A3+f%3A%2150&fields=f2%2Cf3%2Cf4%2Cf8%2Cf12%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf24%2Cf25%2Cf22%2Cf33%2Cf11%2Cf62%2Cf128%2Cf124%2Cf107%2Cf104%2Cf105%2Cf136 (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+  },
+  "akshare-行业板块": {
+    "status": "error",
+    "error": "HTTPSConnectionPool(host='17.push2.eastmoney.com', port=443): Max retries exceeded with url: /api/qt/clist/get?pn=1&pz=100&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=m%3A90+t%3A2+f%3A%2150&fields=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf9%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf23%2Cf24%2Cf25%2Cf26%2Cf22%2Cf33%2Cf11%2Cf62%2Cf128%2Cf136%2Cf115%2Cf152%2Cf124%2Cf107%2Cf104%2Cf105%2Cf140%2Cf141%2Cf207%2Cf208%2Cf209%2Cf222 (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+  },
+  "akshare-申万一级行业": {
+    "status": "success",
+    "count": 31,
+    "columns": [
+      "行业代码",
+      "行业名称",
+      "成份个数",
+      "静态市盈率",
+      "TTM(滚动)市盈率",
+      "市净率",
+      "静态股息率"
+    ],
+    "sample": "{\"行业代码\":{\"0\":\"801010.SI\",\"1\":\"801030.SI\",\"2\":\"801040.SI\",\"3\":\"801050.SI\",\"4\":\"801080.SI\"},\"行业名称\":{\"0\":\"农林牧渔\",\"1\":\"基础化工\",\"2\":\"钢铁\",\"3\":\"有色金属\",\"4\":\"电子\"},\"成份个数\":{\"0\":104,\"1\":409,\"2\":44,\"3\":142,\"4\":484},\"静态市盈率\":{\"0\":25.28,\"1\":29.89,\"2\":19.81,\"3\":29.26,\"4\":73.27},\"TTM(滚动)市盈率\":{\"0\":31.9,\"1\":28.91,\"2\":20.25,\"3\":23.87,\"4\":65.17},\"市净率\":{\"0\":2.37,\"1\":2.65,\"2\":1.12,\"3\":4.04,\"4\":6.73},\"静态股息率\":{\"0\":2.05,\"1\":1.4,\"2\":2.01,\"3\":1.15,\"4\":0.48}}"
+  },
+  "akshare-概念成分股(人工智能)": {
+    "status": "error",
+    "error": "('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))"
+  },
+  "akshare-同花顺概念板块": {
+    "status": "success",
+    "count": 375,
+    "columns": [
+      "name",
+      "code"
+    ],
+    "sample": "{\"name\":{\"0\":\"阿尔茨海默概念\",\"1\":\"AI PC\",\"2\":\"AI手机\",\"3\":\"AI语料\",\"4\":\"阿里巴巴概念\"},\"code\":{\"0\":\"308614\",\"1\":\"309121\",\"2\":\"309120\",\"3\":\"309126\",\"4\":\"301558\"}}"
+  },
+  "akshare-同花顺行业板块": {
+    "status": "error",
+    "error": "HTTPSConnectionPool(host='q.10jqka.com.cn', port=443): Max retries exceeded with url: /thshy/detail/code/881272/ (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+  },
+  "东方财富-概念关联(新能源汽车)": {
+    "status": "non_json",
+    "status_code": 502,
+    "size_bytes": 157,
+    "sample": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.26.2</center>\r\n</body>\r\n</html>\r\n"
+  },
+  "东方财富-产业链图谱API(探测)": {
+    "status": "non_json",
+    "status_code": 200,
+    "size_bytes": 1718,
+    "sample": "ï»¿<!DOCTYPE html>\r\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\r\n<head>\r\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\r\n    <title>æ F10èµæ</title>\r\n    <style type=\"text/css\">\r\n        .parent {\r\n            position: fixed;\r\n            top: 50%;\r\n            bottom: 50%;\r\n            left: 50%;\r\n            right: 50%;\r\n            width: 0;\r\n            height: 0;\r\n        }\r\n\r\n        .show {\r\n            border: 0px solid red;\r\n            width: 20rem;\r\n   "
+  },
+  "东方财富-F10行业分类": {
+    "status": "success",
+    "status_code": 200,
+    "size_bytes": 6615,
+    "data_keys": [
+      "jbzl",
+      "fxxg"
+    ],
+    "sample": "{\n  \"jbzl\": [\n    {\n      \"SECUCODE\": \"000001.SZ\",\n      \"SECURITY_CODE\": \"000001\",\n      \"SECURITY_NAME_ABBR\": \"平安银行\",\n      \"ORG_CODE\": \"10004085\",\n      \"ORG_NAME\": \"平安银行股份有限公司\",\n      \"ORG_NAME_EN\": \"Ping An Bank Co., Ltd.\",\n      \"FORMERNAME\": \"深发展A→S深发展A→深发展A\",\n      \"STR_CODEA\": \"000001\",\n      \"STR_NAMEA\": \"平安银行\",\n      \"STR_CODEB\": null,\n      \"STR_NAMEB\": null,\n      \"STR_CODEH\": null,\n      \"STR_NAMEH\": null,\n      \"SECURITY_TYPE\": \"深交所主板A股\",\n      \"EM2016\": \"金融-银行-股份制与城商行\",\n      \"TRADE_MARKET\": \"深圳证券交易所\",\n      \"INDUSTRYCSRC1\": \"金融业-货币金融服务\",\n      \"PRESIDENT\": \"冀光恒\",\n      \"LEGAL_PERSON\": \"谢永林\",\n      \"SECRETARY\": \"周强\",\n      \"CHAIRMAN\": \"谢永林\",\n      \"SECPRESENT\": \"吕旭光\",\n      \"INDEDIRECTORS\": \"刘峰,潘敏,吴志攀,张杰,杨运杰\",\n      \"ORG_TEL\": \"0755-82080387\",\n      \"ORG_EMAIL\": \"PAB_db@pingan.com.cn\",\n      \"ORG_FAX\": \"0755-82080386\",\n      \"ORG_WEB\": \"bank.pingan.com\",\n      \"ADDRESS\": \"中国广东省深圳市深南东路5047号,中国广东省深圳市福田区益田路5023号平安金融中心B座\",\n      \"REG_ADDRESS\": \"中华人民共和国广东省深圳市罗湖区深南东路5047号\",\n      \"PROVINCE\": \"广东\",\n      \"ADDRESS_POSTCODE\": \"518001,518033\",\n      \"REG_CAPITAL\": 1940591.8198,\n      \"REG_NUM\": \"91440300192185379H\",\n      \"EMP_NUM\": 41698,\n      \"TATOLNUMBER\": 16,\n      \"LAW_FIRM\": \"北京市海问(深圳)律师事务所\",\n      \"ACCOUNTFIRM_NAME\": \"安永华明会计师事务所(特殊普通合伙)\",\n      \"ORG_PROFILE\": \"    平安银行股份有限公司是一家总部设在深圳的全国性股份制商业银行(SZ000001),其前身深圳发展银行是中国内地首家公开上市的全国性股份制银行。本行坚守金融为民的初心,经过多年发展,已成长为一家经营管理成熟稳健、机构网点覆盖广泛、金融服务品类齐全、品牌影响力市场领先的商业银行,在科技赋能、零售业务、综合金融等领域形成独特竞争力和鲜明经营特色。发展战略本行紧跟国家政策导向和监管要求,坚持党建引领,坚持金融工作的政治性、人民性,以“中国最卓越、全球领先的智能化零售银行”为战略目标,坚持“零售做强、对公做精、同业做专”的战略方针,做好金融“五篇大文章”,服务新质生产力,持续深化数字化转型,强化风险管理,确保产品和服务真正凸显“专业·价值”,为客户提供“省心、省时、又省钱”的金融服务。业绩概览2025年上半年,本行党建引领全面深化,科技赋能不断深入,风险控制有力有效,经营效率不断提升,战略改革成果逐步显现,整体业务经营保持稳健,部分重要业绩指标呈现积极趋势。零售做强本行零售业务坚守服务普惠民生的初心使命,坚持零售战略定位不动摇,深化推进零售战略转型,持续升级贷款业务、存款和财富管理业务两大板块,夯实数字化和综合金融两大平台基础,推动零售业务高质量、可持续发展。对公做精本行对公业务聚焦“做精行业、做精客户、做精产品”,紧跟国家产业发展政策,持续加大对先进制造业、绿色金融、科技金融、普惠金融、基础设施、乡村振兴等重点领域的融资支持力度。充分发挥平安集团综合金融优势,通过“商行+投行+投资”的综合性解决方案,为客户提供一站式金融服务,助力企业产业转型升级。同业做专本行资金同业业务顺应国家金融市场"
+  }
+}

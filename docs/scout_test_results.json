@@ -1,0 +1,125 @@
+[
+  {
+    "stock": "贵州茅台",
+    "news_title": "贵州茅台600519.SH)：2026年一季报净利润为272.43亿元、同比较去年同期上涨1.47%",
+    "facts_count": 7,
+    "facts": [
+      {
+        "subject": "贵州茅台",
+        "predicate": "发布",
+        "object": "2026年一季报",
+        "confidence": 1.0
+      },
+      {
+        "subject": "贵州茅台",
+        "predicate": "净利润为",
+        "object": "272.43亿元",
+        "confidence": 1.0
+      },
+      {
+        "subject": "贵州茅台",
+        "predicate": "净利润同比上涨",
+        "object": "1.47%",
+        "confidence": 1.0
+      },
+      {
+        "subject": "贵州茅台",
+        "predicate": "营业总收入为",
+        "object": "547.03亿元",
+        "confidence": 1.0
+      },
+      {
+        "subject": "贵州茅台",
+        "predicate": "营业总收入较去年同报告期增加",
+        "object": "32.59亿元",
+        "confidence": 1.0
+      },
+      {
+        "subject": "贵州茅台",
+        "predicate": "营业总收入实现连续上涨",
+        "object": "5年",
+        "confidence": 1.0
+      },
+      {
+        "subject": "贵州茅台",
+        "predicate": "营业总收入同比上涨",
+        "object": "6.34%",
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "stock": "五粮液",
+    "news_title": "000858 最新公告！五粮液集团斥资不低于30亿元增持",
+    "facts_count": 6,
+    "facts": [
+      {
+        "subject": "五粮液集团",
+        "predicate": "斥资增持",
+        "object": "不低于30亿元",
+        "confidence": 1.0
+      },
+      {
+        "subject": "五粮液000858",
+        "predicate": "披露",
+        "object": "2025年年度报告",
+        "confidence": 1.0
+      },
+      {
+        "subject": "五粮液000858",
+        "predicate": "实施追溯调整",
+        "object": "2025年前三季度财务数据",
+        "confidence": 1.0
+      },
+      {
+        "subject": "五粮液",
+        "predicate": "发布公告",
+        "object": "公告",
+        "confidence": 1.0
+      },
+      {
+        "subject": "公司",
+        "predicate": "进行业务模式梳理",
+        "object": "2025年业务模式",
+        "confidence": 1.0
+      },
+      {
+        "subject": "公司",
+        "predicate": "调整收入确认核算",
+        "object": "2025年部分业务收入确认相关核算",
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "stock": "宁德时代",
+    "news_title": "2026年一季报净利润为207.38亿元、宁德时代300750.SZ)较去年同期上涨48.52%",
+    "facts_count": 4,
+    "facts": [
+      {
+        "subject": "宁德时代",
+        "predicate": "净利润同比上涨",
+        "object": "207.38亿元，同比上涨48.52%",
+        "confidence": 0.95
+      },
+      {
+        "subject": "宁德时代",
+        "predicate": "营业总收入同比上涨",
+        "object": "1291.31亿元，同比上涨52.45%",
+        "confidence": 0.95
+      },
+      {
+        "subject": "宁德时代",
+        "predicate": "营业总收入连续上涨",
+        "object": "2年",
+        "confidence": 0.95
+      },
+      {
+        "subject": "宁德时代",
+        "predicate": "发布",
+        "object": "2026年一季报",
+        "confidence": 0.95
+      }
+    ]
+  }
+]
